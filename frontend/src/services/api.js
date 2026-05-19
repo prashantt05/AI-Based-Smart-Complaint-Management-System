@@ -3,7 +3,7 @@ import axios from 'axios';
 const isProduction = import.meta.env.PROD;
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || (isProduction ? 'https://smart-resolve-api.onrender.com/api' : 'http://localhost:5000/api'),
+  baseURL: import.meta.env.VITE_API_URL || (isProduction ? 'https://ai-based-smart-complaint-management-19sc.onrender.com/api' : 'http://localhost:5000/api'),
 });
 
 // Request interceptor to add the auth token to the headers
